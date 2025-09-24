@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "TASA Orbiter", sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Typography */
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 650;
+    text-align: center;
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+h1,
+h2,
+h3,
+span {
+    color: #FF822C;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Utility classes */
+.siz22 {
+    font-size: 22px;
+}
+
+.siz24 {
+    font-size: 24px;
+}
+
+.gray {
+    color: gray;
+}
+
+.common-padding {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #FF822C;
+    border-radius: 7px;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #d97430;
+}
+.sign-in-btn {
+    background-color: transparent;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sign-in-btn:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Navbar */
+.navbar-brand img {
+    height: 40px;
+}
+
+/* Banner */
+.banner {
+    position: relative;
+    background-image: url('../images/hero-section.png');
+    background-repeat: no-repeat;
+    background-size: cover;   /* fills the whole section */
+    background-position: right center;
+    min-height: 500px;        /* makes sure it has height */
+    display: flex;
+    align-items: center;
+}
+
+.banner h1 {
+    margin: 10px 0 15px;
+    max-width: 550px;
+}
+
+.link {
+    width: 370px;
+    height: 60px;
+    border: 1px solid rgb(163, 163, 163);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.link-content {
+    display: flex;
+    align-items: center;
+}
+
+.link-content i {
+    margin: 0 10px 0 25px;
+}
+
+.link-btn {
+    background-color: transparent;
+    color: #FF822C;
+    border: 2px solid #FF822C;
+    padding: 15px 9px;
+}
+
+.link-btn-clips {
+    padding: 20px;
+    margin-right: -1px;
+    border-radius: 7px;
+}
+
+.data2 {
+    margin-top: 25px;
+}
+
+/* SaaS Video */
+.saas-video {
+    position: relative;
+}
+
+.saas-vid {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%);
+}
+
+.card {
+    background-color: rgba(255, 130, 44, 0.20);
+    padding: 50px;
+    text-align: center;
+    height: 360px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+.card figure {
+    width: 150px;
+    margin: 0 auto;
+}
+
+.card-content p {
+    margin-top: 20px;
+}
+
+/* SaaS Function */
+.saas-function {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.saas-left h3,
+.saas-left>p {
+    max-width: 530px;
+}
+
+.saas-right input {
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid rgb(188, 188, 188);
+    width: 100%;
+    background-color: rgb(244, 244, 244);
+    color: rgb(102, 102, 102);
+}
+
+.saas-right a {
+    display: block;
+    margin: 15px 0;
+    font-size: 18px;
+    color: rgb(39, 39, 39);
+}
+
+/* Themes */
+.themes h2 {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.theme-btn {
+    background-color: transparent;
+    border: 1px solid #FF822C;
+    color: black;
+}
+
+/* Template */
+.template h2 {
+    margin-bottom: 40px;
+}
+
+.temp {
+    text-align: end;
+    margin: 50px 0;
+    font-weight: bold;
+}
+
+.temp img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+/* Questions */
+.question h2 {
+    margin-bottom: 15px;
+}
+
+.question-content a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.question-content img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+/* User */
+.user h2 {
+    margin-bottom: 30px;
+}
+
+.user-img img {
+    margin-right: -15px;
+}
+
+/* SaaS Free */
+.saas-free {
+    background-image: url('../images/user/saas-vid.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 350px;
+    position: relative;
+}
+
+.saas-content {
+    position: absolute;
+    right: 100px;
+    top: 60px;
+}
+
+.saas-content h2 {
+    width: 550px;
+    color: white;
+    text-align: start;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.saas-vid-btn {
+    background-color: white;
+    color: #FF822C;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.saas-vid-btn img {
+    width: 30px;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    padding: 50px 0;
+    font-size: 15px;
+}
+
+.footer p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    display: block;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.footer a:hover {
+    color: #FF822C;
+}
+
+.footer ul {
+    padding-left: 0;
+}
+
+.footer .dropdown .btn {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 14px;
+    color: black;
+}
+
+.footer .form-control {
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.footer .btn-primary {
+    background-color: #FF822C;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer .btn-primary:hover {
+    background-color: #d97430;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        background-size: 60%;     /* shrink image instead of centering */
+        background-position: right top; /* stick right, not center */
+        min-height: 400px;
+        padding-top: 80px;
+    }
+    .banner h1 {
+        max-width: 100%;
+    }
+}
